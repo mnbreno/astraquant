@@ -4,6 +4,8 @@
 
 This repository documents and ships **your** ArtisanROM-based work under a distinct name so it is not confused with upstream [ArtisanROM/ArtisanROM](https://github.com/ArtisanROM/ArtisanROM).
 
+**Fork policy — bugs:** We are **just a fork** and **share bugs with upstream**. Report and follow ROM issues on **[ArtisanROM Issues](https://github.com/ArtisanROM/ArtisanROM/issues)** so nothing is duplicated. Use **this repo’s Issues** only for problems **specific to AstraQuant** (see [docs/BUGS.md](docs/BUGS.md)).
+
 ## Upstream
 
 - **ArtisanROM Quant** — https://github.com/ArtisanROM/ArtisanROM  

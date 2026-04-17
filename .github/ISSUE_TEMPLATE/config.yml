@@ -1,0 +1,10 @@
+# Bug reports belong on upstream ArtisanROM — we share the same tracker for ROM bugs.
+blank_issues_enabled: true
+
+contact_links:
+  - name: ArtisanROM upstream (bugs & known issues)
+    url: https://github.com/ArtisanROM/ArtisanROM/issues
+    about: Report ROM bugs, search existing issues, and track fixes here — AstraQuant shares this tracker.
+  - name: ArtisanROM discussions
+    url: https://github.com/ArtisanROM/ArtisanROM/discussions
+    about: Optional upstream discussions (if enabled).

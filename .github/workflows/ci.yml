@@ -30,6 +30,7 @@ jobs:
           test -f LICENSE
           test -f .gitignore
           test -f docs/CHANGELOG-AstraQuant.md
+          test -f docs/BUGS.md
           test -f releases/README.txt
 
       - name: Block accidental huge files in commits (simple guard)
