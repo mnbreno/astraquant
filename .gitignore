@@ -1,0 +1,19 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Large ROM artifacts (publish via Releases instead of committing)
+releases/*.zip
+releases/*.tar
+releases/*.tar.*
+releases/*.img
+releases/*.lz4
+releases/*.bin
+!releases/README.txt
+
+# Optional local mirrors of upstream tree
+upstream/
+.cache/
