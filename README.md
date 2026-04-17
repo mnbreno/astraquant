@@ -28,28 +28,34 @@ Edit this README when you publish your first build (version, changelog link, Tel
 
 ## Rename the moniker
 
-Replace **AstraQuant** everywhere (repo folder name, README title, GitHub repo name) if you prefer another codename.
+Replace **AstraQuant** everywhere (repo folder name, README title) if you prefer another codename. The intended **GitHub repo slug** for this project is **`astraquant`** (see Publish section).
 
 ## CI (GitHub Actions)
 
-Workflow [`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs on **push** / **pull_request** to `main` (and `master`) and via **workflow_dispatch**. It checks that core files exist. After you push, replace `OWNER/REPO` in the badge URL:
+Workflow [`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs on **push** / **pull_request** to `main` (and `master`) and via **workflow_dispatch**. It checks that core files exist.
 
-[![CI](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/ci.yml)
+**GitHub repository name:** **`astraquant`** ([mnbreno/astraquant](https://github.com/mnbreno/astraquant)).
+
+[![CI](https://github.com/mnbreno/astraquant/actions/workflows/ci.yml/badge.svg)](https://github.com/mnbreno/astraquant/actions/workflows/ci.yml)
 
 **Dependabot** ([`.github/dependabot.yml`](.github/dependabot.yml)) opens weekly PRs to bump Action versions.
 
 ## Publish this repo on GitHub (public)
 
-1. On GitHub: **New repository** → name it e.g. `artisanrom-astraquant` → **Public** → create **without** README (this folder already has one).
-2. From this directory:
+From this directory (requires [GitHub CLI](https://cli.github.com/) `gh` and `gh auth login`):
 
 ```bash
-git remote add origin https://github.com/YOUR_USER/REPO_NAME.git
-git branch -M main
+gh repo create astraquant --public --source=. --remote=origin --push --description "ArtisanROM AstraQuant — Exynos 990 / SM-G988B fork docs & CI"
+```
+
+If the repo already exists and only `origin` is missing:
+
+```bash
+git remote add origin https://github.com/mnbreno/astraquant.git
 git push -u origin main
 ```
 
-Or with [GitHub CLI](https://cli.github.com/): `gh repo create YOUR_USER/artisanrom-astraquant --public --source=. --remote=origin --push`
+Manual alternative: GitHub → **New repository** → name **`astraquant`** → **Public** → without README, then add `origin` and push as above.
 
 ## Disclaimer
 
