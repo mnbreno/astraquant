@@ -28,6 +28,14 @@ Edit this README when you publish your first build (version, changelog link, Tel
 
 Replace **AstraQuant** everywhere (repo folder name, README title, GitHub repo name) if you prefer another codename.
 
+## CI (GitHub Actions)
+
+Workflow [`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs on **push** / **pull_request** to `main` (and `master`) and via **workflow_dispatch**. It checks that core files exist. After you push, replace `OWNER/REPO` in the badge URL:
+
+[![CI](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/ci.yml)
+
+**Dependabot** ([`.github/dependabot.yml`](.github/dependabot.yml)) opens weekly PRs to bump Action versions.
+
 ## Publish this repo on GitHub (public)
 
 1. On GitHub: **New repository** → name it e.g. `artisanrom-astraquant` → **Public** → create **without** README (this folder already has one).

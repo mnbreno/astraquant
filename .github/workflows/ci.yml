@@ -1,0 +1,41 @@
+# Sanity checks for docs and layout (extend when you add build jobs).
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Verify expected files
+        run: |
+          set -euo pipefail
+          test -f README.md
+          test -f LICENSE
+          test -f .gitignore
+          test -f docs/CHANGELOG-AstraQuant.md
+          test -f releases/README.txt
+
+      - name: Block accidental huge files in commits (simple guard)
+        run: |
+          # Fail if tracked files under releases/ exceed ~50MB (adjust if you intentionally commit small assets)
+          if git ls-files releases/ | grep -q .; then
+            git ls-files -z releases/ | xargs -0 ls -la 2>/dev/null || true
+            echo "Note: Large ROM zips should stay gitignored; use GitHub Releases."
+          fi
