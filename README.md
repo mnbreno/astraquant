@@ -28,6 +28,19 @@ Edit this README when you publish your first build (version, changelog link, Tel
 
 Replace **AstraQuant** everywhere (repo folder name, README title, GitHub repo name) if you prefer another codename.
 
+## Publish this repo on GitHub (public)
+
+1. On GitHub: **New repository** → name it e.g. `artisanrom-astraquant` → **Public** → create **without** README (this folder already has one).
+2. From this directory:
+
+```bash
+git remote add origin https://github.com/YOUR_USER/REPO_NAME.git
+git branch -M main
+git push -u origin main
+```
+
+Or with [GitHub CLI](https://cli.github.com/): `gh repo create YOUR_USER/artisanrom-astraquant --public --source=. --remote=origin --push`
+
 ## Disclaimer
 
 ```
